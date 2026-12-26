@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabrina · Mes liens</title>
+<meta name="description" content="Découvrir les parfums, recevoir le catalogue, rejoindre l'équipe ou échanger avec Sabrina sur WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:G;src:url(GI-400.ttf);font-weight:400}
+@font-face{font-family:G;src:url(GI-700.ttf);font-weight:700}
+:root{--bg:#2a1810;--card:#38231a;--line:#5d4330;--beige:#f6efe4;--soft:#dccdbb;--gold:#d3b27a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#fff;font:17px/1.5 G,system-ui,sans-serif}
+.wrap{max-width:480px;margin:0 auto;min-height:100vh;background:var(--bg)}
+.hero{position:relative;height:210px;background:radial-gradient(90% 120% at 20% 0%,#c9a468 0%,rgba(201,164,104,0) 60%),radial-gradient(80% 110% at 90% 10%,#8a6a35 0%,rgba(138,106,53,0) 65%),linear-gradient(160deg,#6b4a35,#3a2318)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(42,24,16,0) 35%,var(--bg))}
+.id{position:relative;margin-top:-122px;text-align:center;padding:0 24px;z-index:1}
+.av{width:140px;height:140px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);background:#fff;display:block;margin:0 auto 14px}
+h1{margin:0;font:700 48px/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.5px}
+.brand{margin:4px 0 0;font:400 32px/1.15 'Pinyon Script','Cormorant Garamond',cursive;color:var(--gold)}
+.role{margin:10px 0 0;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--soft);font-weight:700}
+.big{margin:18px 0 0;line-height:1}.big b{display:block;font:700 68px/1 'Cormorant Garamond',Georgia,serif;font-variant-numeric:lining-nums;color:var(--gold)}.big span{display:block;margin-top:6px;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:var(--soft)}
+.bio{margin:14px auto 0;max-width:340px;color:var(--soft);font-size:16px}
+.soc{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0 4px}
+.soc a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--gold);color:var(--beige);text-decoration:none;font-size:15px;white-space:nowrap}
+.soc a:hover{background:var(--card)}
+.soc svg,.ar svg{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+main{padding:18px 18px 50px;display:flex;flex-direction:column;gap:14px}
+.sec{margin:14px 0 0;text-align:center;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--soft)}
+.card{display:flex;align-items:center;gap:14px;padding:12px;border-radius:22px;background:var(--card);border:1px solid var(--line);color:#fff;text-decoration:none;text-align:left;font:inherit;width:100%;cursor:pointer;transition:transform .15s,background .15s}
+.card:hover{transform:translateY(-1px);background:#462d21}
+.card img{width:78px;height:78px;border-radius:16px;object-fit:cover;flex:none}
+.card .t{flex:1;min-width:0}
+.card b{display:block;font-size:18px;line-height:1.25}
+.card small{display:block;color:var(--soft);font-size:14px;line-height:1.35;margin-top:3px}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;border-radius:99px;padding:3px 10px;margin-bottom:6px;color:var(--gold);border:1px solid var(--gold)}
+.ar{width:36px;height:36px;flex:none;border-radius:50%;background:var(--gold);color:var(--bg);display:grid;place-items:center}
+.card.main{background:var(--beige);color:var(--bg);border-color:var(--beige)}
+.card.main small{color:#5f4636}.card.main .ar,.card.main .badge{background:var(--bg);color:var(--gold);border-color:var(--bg)}
+.card.main:hover{background:#fff}
+.form{display:none;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;gap:12px;flex-direction:column}
+.form.on{display:flex}
+label{font-size:14px;font-weight:700}
+input,select{width:100%;margin-top:4px;background:var(--bg);color:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 12px;font:inherit;font-size:16px}
+fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-size:15px;font-weight:700;margin-bottom:8px}.hint{margin:-6px 0 8px;font-size:13px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{position:relative}.chips input{position:absolute;opacity:0;width:1px;height:1px;margin:0}.chips span{display:inline-flex;align-items:center;min-height:40px;padding:7px 14px;border:1px solid var(--line);border-radius:99px;font-size:15px;font-weight:400;cursor:pointer}.chips input:checked+span{background:var(--gold);color:var(--bg);border-color:var(--gold)}.chips input:focus-visible+span{outline:2px solid var(--beige);outline-offset:2px}
+[hidden]{display:none!important}
+.send{display:grid;place-items:center;text-align:center;background:var(--gold);color:var(--bg);border-radius:99px;min-height:50px;padding:6px 16px;font-weight:700;text-decoration:none}
+.note{font-size:13px;color:var(--soft);margin:0;text-align:center}
+.intro{margin:-4px 0 0;text-align:center;color:var(--beige);font-size:16px}
+.how{margin:-6px 6px 0;color:var(--soft);font-size:15px}
+.how summary{cursor:pointer;color:var(--gold);font-weight:700;font-size:14px;list-style:none;padding:4px 0}
+.how summary::-webkit-details-marker{display:none}
+.how summary::before{content:"+ "}
+.how[open] summary::before{content:"– "}
+.how ol{margin:6px 0 0;padding-left:22px}
+.how li{margin:0 0 6px}
+.how p{margin:4px 0 6px;font-size:14px}
+footer{text-align:center;color:var(--soft);font-size:13px;padding:22px 0 20px}
+footer img{display:block;width:150px;height:auto;margin:0 auto 12px}
+footer p{margin:0}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--beige);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="hero" aria-hidden="true"></div>
+ <div class="id">
+  <img class="av" src="sabrina.jpg" alt="Sabrina">
+  <h1>Sabrina</h1>
+  <p class="brand">L’écrin des sens</p>
+  <p class="role">Conseillère Chogan</p>
+  <div class="big"><b>+140</b><span>parfums à découvrir</span></div>
+  <p class="bio">Parfums, soins, maquillage, maison : je t’aide à trouver ce qui te ressemble, à ton rythme et sans pression.</p>
+  <p class="bio">Envie de te lancer ? Je t’accueille dans mon équipe et je t’accompagne pour devenir consultante.</p>
+  <div class="soc">
+   <a href="https://wa.me/33677588865" target="_blank" rel="noopener" aria-label="WhatsApp : 06 77 58 88 65"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>06 77 58 88 65</a>
+   <a href="https://www.instagram.com/lecrin.des.sens/" target="_blank" rel="noopener" aria-label="Instagram : @lecrin.des.sens"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>@lecrin.des.sens</a>
+<a href="mailto:lecrindessens.sabrina@gmail.com" style="font-size:13.5px" aria-label="E-mail : lecrindessens.sabrina@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>lecrindessens.sabrina@gmail.com</a>
+  </div>
+ </div>
+ <main>
+  <p class="sec">L’activité</p>
+  <button class="card main" id="ask" type="button" aria-expanded="false" aria-controls="f">
+   <img src="mallette.jpg" alt="">
+   <span class="t"><span class="badge">Sur demande</span><b>Recevoir la présentation</b><small>Comment ça marche, le démarrage, l’accompagnement. Je te l’envoie personnellement.</small></span>
+   <span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </button>
+  <form class="form" id="f">
+   <div><label for="p">Ton prénom</label><input id="p" autocomplete="given-name"></div>
+   <div><label for="s">Ta situation</label><select id="s"><option>Salariée</option><option>Maman au foyer</option><option>Étudiante</option><option>À mon compte</option><option>En recherche d’emploi</option><option>Autre</option></select></div>
+   <div><label for="c">Ce que tu cherches</label><select id="c"><option>Un petit complément de revenu</option><option>Changer de vie</option><option>Je veux juste en savoir plus</option></select></div>
+   <a class="send" id="fgo" href="https://wa.me/33677588865" target="_blank" rel="noopener">Envoyer ma demande sur WhatsApp</a>
+   <p class="note">Les documents ne sont pas en ligne : je te les envoie après un premier échange.</p>
+  </form>
+  <a class="card" id="join" href="https://www.chogangroupspa.com/registration_consultant/SAB636354" target="_blank" rel="noopener">
+   <img src="equipe.jpg" alt="">
+   <span class="t"><span class="badge">Équipe</span><b>Rejoindre l’équipe</b><small>Ton inscription en 2 minutes, et je t’accompagne dès le premier jour.</small></span>
+   <span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </a>
+
+  <p class="sec">La boutique</p>
+  <a class="card" href="https://wa.me/33677588865?text=Bonjour%20Sabrina%2C%20j%27aimerais%20recevoir%20le%20catalogue%20%3A)" target="_blank" rel="noopener">
+   <img src="interieur.jpg" alt="">
+   <span class="t"><span class="badge">Catalogue</span><b>Recevoir le catalogue</b><small>Envoyé directement sur ton WhatsApp.</small></span>
+   <span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </a>
+  <p class="sec">Commander</p>
+  <p class="intro">Deux façons de commander, choisis celle qui te ressemble :</p>
+  <a class="card main" id="accomp" href="https://lecrindessens.github.io" target="_blank" rel="noopener">
+   <img src="sabrina.jpg" alt="">
+   <span class="t"><span class="badge">Avec Sabrina</span><b>Commande avec moi</b><small>Tu choisis dans mon catalogue et tu m’envoies ta commande sur WhatsApp. Pas de compte à créer.</small></span>
+   <span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </a>
+  <details class="how"><summary>Comment ça marche ?</summary>
+   <ol>
+    <li>Ouvre mon catalogue et ajoute tes coups de cœur au panier (parfum, format, teinte…).</li>
+    <li>Dans le panier, indique tes coordonnées : ta commande s’écrit toute seule dans un message WhatsApp.</li>
+    <li>Envoie-le-moi. Je te conseille si besoin, je te confirme le montant, puis tu règles et je m’occupe de tout.</li>
+   </ol>
+   <p>Idéal si tu hésites, si tu veux un conseil ou si tu préfères ne pas créer de compte.</p>
+  </details>
+  <a class="card" id="shop" href="https://www.chogangroupspa.com/referral/SAB636354/FR" target="_blank" rel="noopener">
+   <img src="maquillage.jpg" alt="">
+   <span class="t"><span class="badge">En autonomie</span><b>Commande sur Chogan</b><small>Tu crées ton compte client Chogan, puis tu commandes et paies en ligne. Livraison chez toi.</small></span>
+   <span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </a>
+  <details class="how"><summary>Comment ça marche ?</summary>
+   <ol>
+    <li>Ce bouton ouvre la boutique officielle Chogan, déjà reliée à moi.</li>
+    <li>Crée ton compte client (gratuit, quelques minutes) avec ton e-mail et ton adresse de livraison.</li>
+    <li>Ajoute tes produits au panier et paie directement en ligne : Chogan te livre chez toi.</li>
+   </ol>
+   <p>Garde bien ce lien pour tes prochaines commandes. Une question ? Écris-moi sur WhatsApp, je reste là pour toi.</p>
+  </details>
+  <button class="card" id="qz" type="button" aria-expanded="false" aria-controls="q">
+   <img src="duo.jpg" alt="">
+   <span class="t"><span class="badge">Quiz</span><b>Trouver mon parfum</b><small>4 petites questions, et je te conseille personnellement.</small></span>
+   <span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </button>
+  <form class="form" id="q">
+   <fieldset><legend>1. C’est pour ?</legend>
+    <div class="chips">
+     <label><input type="radio" name="who" value="moi" checked><span>Moi</span></label>
+     <label><input type="radio" name="who" value="offrir"><span>Offrir</span></label>
+    </div></fieldset>
+   <fieldset><legend>2. Genre</legend>
+    <div class="chips">
+     <label><input type="radio" name="genre" value="féminin" checked><span>Féminin</span></label>
+     <label><input type="radio" name="genre" value="masculin"><span>Masculin</span></label>
+    </div></fieldset>
+   <fieldset><legend id="q3">3. Tu aimes plutôt…</legend><p class="hint">Plusieurs choix possibles</p>
+    <div class="chips">
+     <label><input type="checkbox" name="like" value="sucré, gourmand"><span>Sucré, gourmand</span></label>
+     <label data-g="féminin"><input type="checkbox" name="like" value="fleuri"><span>Fleuri</span></label>
+     <label data-g="féminin"><input type="checkbox" name="like" value="fruité"><span>Fruité</span></label>
+     <label data-g="féminin"><input type="checkbox" name="like" value="poudré, doux"><span>Poudré, doux</span></label>
+     <label><input type="checkbox" name="like" value="frais"><span>Frais</span></label>
+     <label data-g="masculin"><input type="checkbox" name="like" value="marin"><span>Marin</span></label>
+     <label data-g="masculin"><input type="checkbox" name="like" value="aromatique"><span>Aromatique</span></label>
+     <label><input type="checkbox" name="like" value="boisé"><span>Boisé</span></label>
+     <label data-g="masculin"><input type="checkbox" name="like" value="cuiré"><span>Cuiré</span></label>
+     <label><input type="checkbox" name="like" value="épicé, oriental"><span>Épicé, oriental</span></label>
+     <label><input type="checkbox" name="like" value="musqué"><span>Musqué</span></label>
+     <label><input type="checkbox" name="nsp" value="1"><span>Je ne sais pas</span></label>
+    </div></fieldset>
+   <fieldset data-w="moi"><legend>4. Le parfum que tu portes ou que tu adores en ce moment</legend>
+    <input id="fav" placeholder="Facultatif" autocomplete="off" aria-label="Parfum préféré du moment"></fieldset>
+   <fieldset data-w="offrir" hidden><legend>4. Pour quelle occasion ?</legend>
+    <div class="chips">
+     <label><input type="radio" name="occ" value="Noël"><span>Noël</span></label>
+     <label><input type="radio" name="occ" value="Anniversaire"><span>Anniversaire</span></label>
+     <label><input type="radio" name="occ" value="Saint-Valentin"><span>Saint-Valentin</span></label>
+     <label><input type="radio" name="occ" value="Remerciement"><span>Remerciement</span></label>
+     <label><input type="radio" name="occ" value="Juste pour faire plaisir"><span>Juste pour faire plaisir</span></label>
+    </div></fieldset>
+   <a class="send" id="qgo" href="https://wa.me/33677588865" target="_blank" rel="noopener">Recevoir mon conseil sur WhatsApp</a>
+  </form>
+  <footer><img src="chogan.png" alt="Chogan"><p>L’écrin des sens par Sabrina</p></footer>
+ </main>
+</div>
+<script>
+{
+const $=i=>document.getElementById(i),WA='https://wa.me/33677588865?text=';
+// Ouvre / ferme un formulaire
+const toggle=(btn,form)=>{btn.onclick=()=>btn.setAttribute('aria-expanded',form.classList.toggle('on'))};
+toggle($('ask'),$('f'));toggle($('qz'),$('q'));
+// Les boutons d'envoi sont de vrais liens, mis à jour à chaque réponse
+const majF=()=>{const p=$('p').value.trim();
+ $('fgo').href=WA+encodeURIComponent(`Bonjour Sabrina${p?`, je m'appelle ${p}`:''}. Ma situation : ${$('s').value.toLowerCase()}. Ce que je cherche : ${$('c').value.toLowerCase()}. J'aimerais recevoir la présentation de l'activité.`)};
+// Quiz : les questions 3 et 4 s'adaptent aux réponses 1 (moi / offrir) et 2 (féminin / masculin)
+const majQ=e=>{const q=$('q'),val=n=>q.querySelector(`input[name=${n}]:checked`)?.value,all=[...q.querySelectorAll('input[name=like]')],nsp=q.querySelector('input[name=nsp]'),moi=val('who')==='moi',genre=val('genre');
+ $('q3').textContent=moi?'3. Tu aimes plutôt…':'3. Quel style de senteurs ?';
+ q.querySelectorAll('[data-w]').forEach(b=>b.hidden=b.dataset.w!==val('who'));
+ q.querySelectorAll('[data-g]').forEach(l=>{l.hidden=l.dataset.g!==genre;if(l.hidden)l.firstElementChild.checked=false});
+ if(e?.target===nsp&&nsp.checked)all.forEach(i=>i.checked=false);else if(all.some(i=>i.checked))nsp.checked=false;
+ const likes=all.filter(i=>i.checked).map(i=>i.value).join(', '),fav=$('fav').value.trim(),occ=val('occ');
+ const m=[`Bonjour Sabrina, je cherche un parfum ${genre} ${moi?'pour moi':'à offrir'}.`];
+ if(!moi&&occ)m.push(`Occasion : ${occ.toLowerCase().replace('noël','Noël').replace('saint-valentin','Saint-Valentin')}.`);
+ if(likes)m.push(`${moi?"J'aime plutôt":'Style de senteurs'} : ${likes}.`);else if(nsp.checked)m.push('Je ne sais pas encore quelles senteurs choisir.');
+ if(moi&&fav)m.push(`En ce moment j'adore : ${fav}.`);
+ $('qgo').href=WA+encodeURIComponent(m.join(' ')+' Tu me conseilles quoi ?')};
+for(const [form,maj,go] of [[$('f'),majF,$('fgo')],[$('q'),majQ,$('qgo')]]){
+ form.addEventListener('input',maj);form.addEventListener('change',maj);
+ form.addEventListener('submit',e=>{e.preventDefault();maj();go.click()});maj();
+}
+}
+</script>
+</body>
+</html>
